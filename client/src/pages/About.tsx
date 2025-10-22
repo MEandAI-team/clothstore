@@ -6,19 +6,19 @@ import { Leaf, Users, Heart } from "lucide-react";
 export default function About() {
   const values = [
     {
-      icon: Leaf,
-      title: "Sustainable",
-      description: "We use only organic, eco-friendly materials sourced responsibly",
+      icon: Heart,
+      title: "Quality",
+      description: "Premium materials and craftsmanship in every garment",
     },
     {
       icon: Users,
-      title: "Ethical",
-      description: "Fair trade practices and ethical manufacturing for all our products",
+      title: "Style",
+      description: "Contemporary designs for the modern lifestyle",
     },
     {
-      icon: Heart,
-      title: "Quality",
-      description: "Timeless designs crafted with care to last for years",
+      icon: Leaf,
+      title: "Comfort",
+      description: "Fashion that feels as good as it looks",
     },
   ];
 
@@ -29,11 +29,11 @@ export default function About() {
         <div className="max-w-7xl mx-auto px-4 py-8 md:py-12">
           <div className="max-w-3xl mx-auto text-center mb-16">
             <h1 className="text-4xl md:text-5xl font-semibold mb-6" data-testid="text-about-title">
-              About Emerald Wear
+              About Ravals
             </h1>
             <p className="text-lg text-muted-foreground" data-testid="text-about-intro">
-              We believe in creating beautiful, sustainable fashion that doesn't compromise on style or ethics. 
-              Every piece we create is thoughtfully designed with both people and planet in mind.
+              We believe in creating quality, modern fashion that elevates your style. 
+              Every piece we create is thoughtfully designed for the contemporary man.
             </p>
           </div>
 
@@ -57,17 +57,17 @@ export default function About() {
             <h2 className="text-3xl font-semibold mb-6" data-testid="text-story-title">Our Story</h2>
             <div className="space-y-4 text-muted-foreground">
               <p data-testid="text-story-p1">
-                Founded in 2020, Emerald Wear started with a simple mission: to prove that fashion can be 
-                both beautiful and sustainable. We've grown from a small team of passionate designers to a 
-                global brand that's changing the way people think about their wardrobe.
+                Founded in 2020, Ravals started with a simple mission: to provide quality, modern fashion 
+                for the contemporary man. We've grown from a small team of passionate designers to a 
+                brand that's redefining men's fashion.
               </p>
               <p data-testid="text-story-p2">
-                Every garment we create is made from organic, sustainable materials and produced in facilities 
-                that treat workers fairly and minimize environmental impact. We believe in transparency, which 
-                is why we're proud to share our entire supply chain with our customers.
+                Every garment we create is designed with attention to detail, combining style with comfort. 
+                From casual wear to formal attire, ethnic wear to modern streetwear, we offer a complete 
+                wardrobe solution for today's discerning gentleman.
               </p>
               <p data-testid="text-story-p3">
-                Join us in creating a more sustainable future, one outfit at a time.
+                Join us in experiencing fashion that's crafted for your lifestyle.
               </p>
             </div>
           </div>

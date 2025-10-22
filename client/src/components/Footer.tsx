@@ -19,9 +19,9 @@ export default function Footer() {
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 mb-12">
           {/* Brand */}
           <div>
-            <h3 className="text-xl font-semibold text-primary mb-4">Emerald Wear</h3>
+            <h3 className="text-xl font-semibold text-primary mb-4">Ravals</h3>
             <p className="text-sm text-muted-foreground mb-4">
-              Sustainable fashion for a better tomorrow. Quality clothing that cares for the planet.
+              Modern fashion for the contemporary man. Quality clothing with style and comfort.
             </p>
             <div className="flex gap-3">
               <Button size="icon" variant="ghost" data-testid="button-instagram">
@@ -37,10 +37,10 @@ export default function Footer() {
           <div>
             <h4 className="font-medium mb-4">Shop</h4>
             <ul className="space-y-2 text-sm">
-              <li><Link href="/men"><a className="text-muted-foreground hover:text-foreground" data-testid="link-footer-men">Men</a></Link></li>
-              <li><Link href="/women"><a className="text-muted-foreground hover:text-foreground" data-testid="link-footer-women">Women</a></Link></li>
-              <li><Link href="/kids"><a className="text-muted-foreground hover:text-foreground" data-testid="link-footer-kids">Kids</a></Link></li>
               <li><Link href="/shop"><a className="text-muted-foreground hover:text-foreground" data-testid="link-footer-all">All Products</a></Link></li>
+              <li><a href="#tops" className="text-muted-foreground hover:text-foreground" data-testid="link-footer-tops">Tops</a></li>
+              <li><a href="#bottoms" className="text-muted-foreground hover:text-foreground" data-testid="link-footer-bottoms">Bottoms</a></li>
+              <li><a href="#outerwear" className="text-muted-foreground hover:text-foreground" data-testid="link-footer-outerwear">Outerwear</a></li>
             </ul>
           </div>
 
@@ -79,7 +79,7 @@ export default function Footer() {
 
         {/* Bottom */}
         <div className="pt-8 border-t border-border text-center text-sm text-muted-foreground">
-          <p data-testid="text-copyright">© 2025 Emerald Wear. All rights reserved.</p>
+          <p data-testid="text-copyright">© 2025 Ravals. All rights reserved.</p>
         </div>
       </div>
     </footer>

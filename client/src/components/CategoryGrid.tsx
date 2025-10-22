@@ -11,22 +11,22 @@ interface Category {
 export default function CategoryGrid() {
   const categories: Category[] = [
     {
-      name: "Men",
-      href: "/men",
+      name: "Tops",
+      href: "/shop?category=tops",
       image: "https://images.unsplash.com/photo-1516257984-b1b4d707412e?w=600&h=800&fit=crop",
-      description: "Modern essentials for him",
+      description: "T-shirts, shirts, and more",
     },
     {
-      name: "Women",
-      href: "/women",
-      image: "https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?w=600&h=800&fit=crop",
-      description: "Sustainable style for her",
+      name: "Bottoms",
+      href: "/shop?category=bottoms",
+      image: "https://images.unsplash.com/photo-1624378439575-d8705ad7ae80?w=600&h=800&fit=crop",
+      description: "Jeans, chinos, and trousers",
     },
     {
-      name: "Kids",
-      href: "/kids",
-      image: "https://images.unsplash.com/photo-1503919545889-aef636e10ad4?w=600&h=800&fit=crop",
-      description: "Comfortable wear for children",
+      name: "Outerwear",
+      href: "/shop?category=outerwear",
+      image: "https://images.unsplash.com/photo-1551028719-00167b16eac5?w=600&h=800&fit=crop",
+      description: "Jackets, coats, and blazers",
     },
   ];
 

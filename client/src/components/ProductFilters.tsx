@@ -11,8 +11,15 @@ export default function ProductFilters() {
   const [selectedColors, setSelectedColors] = useState<string[]>([]);
 
   const sizes = ["XS", "S", "M", "L", "XL", "XXL"];
-  const colors = ["Black", "White", "Gray", "Beige", "Green", "Blue"];
-  const categories = ["Tops", "Bottoms", "Dresses", "Outerwear"];
+  const colors = ["Black", "White", "Gray", "Beige", "Green", "Blue", "Navy", "Brown"];
+  const categories = [
+    { label: "All", value: "all" },
+    { label: "👕 Tops", value: "tops", subcategories: ["T-Shirts", "Polo Shirts", "Shirts", "Henley Shirts", "Tank Tops", "Sweatshirts", "Hoodies", "Sweaters"] },
+    { label: "👖 Bottoms", value: "bottoms", subcategories: ["Jeans", "Chinos", "Trousers", "Joggers", "Sweatpants", "Shorts", "Track Pants"] },
+    { label: "🧥 Outerwear", value: "outerwear", subcategories: ["Denim Jackets", "Leather Jackets", "Bomber Jackets", "Parkas", "Windcheaters", "Trench Coats", "Overcoats"] },
+    { label: "🧣 Ethnic Wear", value: "ethnic", subcategories: ["Kurta", "Sherwani", "Nehru Jacket", "Dhoti", "Pathani Suit", "Indo-Western Sets"] },
+    { label: "👔 Formal Wear", value: "formal", subcategories: ["Dress Shirts", "Dress Pants", "Blazers", "Waistcoats", "Suits", "Ties"] },
+  ];
 
   const handleSizeToggle = (size: string) => {
     setSelectedSizes(prev =>
@@ -47,11 +54,25 @@ export default function ProductFilters() {
         <h4 className="font-medium mb-3">Category</h4>
         <div className="space-y-2">
           {categories.map((category) => (
-            <div key={category} className="flex items-center gap-2">
-              <Checkbox id={`category-${category}`} data-testid={`checkbox-category-${category.toLowerCase()}`} />
-              <Label htmlFor={`category-${category}`} className="text-sm cursor-pointer">
-                {category}
-              </Label>
+            <div key={category.value}>
+              <div className="flex items-center gap-2">
+                <Checkbox id={`category-${category.value}`} data-testid={`checkbox-category-${category.value}`} />
+                <Label htmlFor={`category-${category.value}`} className="text-sm cursor-pointer">
+                  {category.label}
+                </Label>
+              </div>
+              {category.subcategories && (
+                <div className="ml-6 mt-1 space-y-1">
+                  {category.subcategories.map((sub) => (
+                    <div key={sub} className="flex items-center gap-2">
+                      <Checkbox id={`sub-${sub}`} data-testid={`checkbox-${sub.toLowerCase().replace(/\s+/g, '-')}`} className="h-3 w-3" />
+                      <Label htmlFor={`sub-${sub}`} className="text-xs cursor-pointer text-muted-foreground">
+                        {sub}
+                      </Label>
+                    </div>
+                  ))}
+                </div>
+              )}
             </div>
           ))}
         </div>

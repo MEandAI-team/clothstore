@@ -16,10 +16,10 @@ export default function Hero() {
       <div className="relative h-full max-w-7xl mx-auto px-4 flex items-center justify-center">
         <div className="text-center text-white">
           <h1 className="text-4xl md:text-6xl font-semibold mb-4 tracking-tight" data-testid="text-hero-title">
-            Sustainable Style for Everyone
+            Modern Style for the Modern Man
           </h1>
           <p className="text-lg md:text-xl mb-8 text-white/90 max-w-2xl mx-auto" data-testid="text-hero-subtitle">
-            Discover our eco-friendly collection of modern, minimalist clothing
+            Discover our collection of quality, contemporary clothing
           </p>
           <div className="flex gap-4 justify-center flex-wrap">
             <Link href="/shop">

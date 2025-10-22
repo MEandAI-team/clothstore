@@ -14,9 +14,6 @@ export default function Navbar() {
   const navLinks = [
     { href: "/", label: "Home" },
     { href: "/shop", label: "Shop" },
-    { href: "/men", label: "Men" },
-    { href: "/women", label: "Women" },
-    { href: "/kids", label: "Kids" },
     { href: "/about", label: "About" },
     { href: "/contact", label: "Contact" },
   ];
@@ -28,7 +25,7 @@ export default function Navbar() {
           {/* Logo */}
           <Link href="/">
             <a className="text-2xl font-semibold text-primary hover-elevate active-elevate-2 px-2 py-1 rounded-md" data-testid="link-home">
-              Emerald Wear
+              Ravals
             </a>
           </Link>
 

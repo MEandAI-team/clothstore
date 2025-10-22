@@ -46,7 +46,7 @@ export default function Contact() {
                 <Mail className="h-6 w-6 text-primary" />
               </div>
               <h3 className="font-semibold mb-2">Email</h3>
-              <p className="text-sm text-muted-foreground">hello@emeraldwear.com</p>
+              <p className="text-sm text-muted-foreground">hello@ravals.com</p>
             </Card>
 
             <Card className="p-6 text-center" data-testid="card-phone">
