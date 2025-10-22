@@ -9,24 +9,32 @@ import { SlidersHorizontal } from "lucide-react";
 import greenTShirt from "@assets/generated_images/Green_t-shirt_product_2f0372fd.png";
 import beigePants from "@assets/generated_images/Beige_pants_product_77fbd8c7.png";
 import whiteHoodie from "@assets/generated_images/White_hoodie_product_d26a94da.png";
-import greenDress from "@assets/generated_images/Green_dress_product_ca84d257.png";
 import creamJacket from "@assets/generated_images/Cream_jacket_product_92db4352.png";
 import beigeJoggers from "@assets/generated_images/Beige_joggers_product_a1499885.png";
-import greenSweater from "@assets/generated_images/Green_sweater_product_75315117.png";
+import denimShirt from "@assets/generated_images/Man_in_denim_shirt_1e5caa6c.png";
+import leatherJacket from "@assets/generated_images/Man_in_leather_jacket_052ea4f4.png";
+import formalWear from "@assets/generated_images/Man_in_formal_wear_70136f4f.png";
+import kurta from "@assets/generated_images/Man_in_kurta_f683df41.png";
+import blazer from "@assets/generated_images/Man_in_blazer_0f09faa5.png";
+import athleisure from "@assets/generated_images/Man_in_athleisure_a9630d44.png";
 
 export default function Shop() {
   const [filtersOpen, setFiltersOpen] = useState(false);
 
   // TODO: remove mock functionality
   const products = [
-    { id: "1", name: "Organic Cotton T-Shirt", price: 29.99, image: greenTShirt, category: "Men's Tops", badge: "New" as const },
-    { id: "2", name: "Linen Relaxed Pants", price: 59.99, image: beigePants, category: "Women's Bottoms" },
-    { id: "3", name: "Oversized Hoodie", price: 49.99, image: whiteHoodie, category: "Unisex", badge: "Sale" as const },
-    { id: "4", name: "Summer Midi Dress", price: 79.99, image: greenDress, category: "Women's Dresses", badge: "New" as const },
-    { id: "5", name: "Sustainable Denim Jacket", price: 89.99, image: creamJacket, category: "Outerwear" },
-    { id: "6", name: "Comfort Joggers", price: 44.99, image: beigeJoggers, category: "Men's Bottoms" },
-    { id: "7", name: "Knit Sweater", price: 64.99, image: greenSweater, category: "Women's Tops" },
-    { id: "8", name: "Organic Cotton T-Shirt", price: 29.99, image: greenTShirt, category: "Men's Tops" },
+    { id: "1", name: "Cotton T-Shirt", price: 29.99, image: greenTShirt, category: "Tops", badge: "New" as const },
+    { id: "2", name: "Casual Chinos", price: 59.99, image: beigePants, category: "Bottoms" },
+    { id: "3", name: "Oversized Hoodie", price: 49.99, image: whiteHoodie, category: "Tops", badge: "Sale" as const },
+    { id: "4", name: "Denim Jacket", price: 89.99, image: creamJacket, category: "Outerwear" },
+    { id: "5", name: "Comfort Joggers", price: 44.99, image: beigeJoggers, category: "Bottoms" },
+    { id: "6", name: "Casual Denim Shirt", price: 54.99, image: denimShirt, category: "Tops", badge: "New" as const },
+    { id: "7", name: "Leather Jacket", price: 149.99, image: leatherJacket, category: "Outerwear" },
+    { id: "8", name: "Formal Dress Shirt", price: 69.99, image: formalWear, category: "Formal Wear" },
+    { id: "9", name: "Traditional Kurta", price: 79.99, image: kurta, category: "Ethnic Wear", badge: "New" as const },
+    { id: "10", name: "Smart Casual Blazer", price: 119.99, image: blazer, category: "Formal Wear" },
+    { id: "11", name: "Athletic Jogger Set", price: 89.99, image: athleisure, category: "Tops" },
+    { id: "12", name: "Classic T-Shirt", price: 29.99, image: greenTShirt, category: "Tops" },
   ];
 
   return (
