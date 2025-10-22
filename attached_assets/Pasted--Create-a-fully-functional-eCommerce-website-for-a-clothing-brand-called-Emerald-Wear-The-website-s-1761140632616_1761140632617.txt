@@ -1,0 +1,62 @@
+“Create a fully functional eCommerce website for a clothing brand called Emerald Wear.
+The website should include the following features and pages:
+
+🏠 Pages:
+
+Home Page: Hero section with latest offers, featured collections, and trending categories (Men, Women, Kids).
+
+Shop Page: Grid view of all products with filters for size, color, price range, and category.
+
+Product Detail Page: High-resolution images, product description, fabric details, price, size selector, ‘Add to Cart’ and ‘Buy Now’ buttons.
+
+Cart Page: Shows selected products, quantity update, and total cost summary.
+
+Checkout Page: Address, payment options (UPI, Razorpay, Credit/Debit card, PayPal), and order confirmation.
+
+My Account Page: Order history, profile details, wishlist.
+
+Admin Dashboard: Add/edit/delete products, manage inventory, view orders, update order status (Processing, Shipped, Delivered), and export reports.
+
+About Us & Contact Page: Brand story, contact form, and Google Map integration.
+
+⚙️ Functionality:
+
+Secure user authentication (login/signup).
+
+Integrated payment gateway (Razorpay for India or Stripe globally).
+
+Order tracking system with unique order ID.
+
+Inventory management and stock alerts in admin panel.
+
+Automated email notifications for order confirmation and shipping updates.
+
+Product search bar and sort options (price low→high, new arrivals, bestsellers).
+
+SEO optimization for all pages (meta titles, product schema).
+
+Responsive design for mobile, tablet, and desktop.
+
+Social media integration (Instagram, Facebook).
+
+Newsletter signup for marketing emails.
+
+🎨 Design Preferences:
+
+Clean, modern layout using white and beige tones with green accent colors.
+
+Minimalist fonts like Poppins or Lato.
+
+Use large product images with hover animations.
+
+Sticky navigation bar and smooth scrolling transitions.
+
+📦 Technical:
+
+Backend with database (for users, products, orders).
+
+Cloud hosting (fast loading).
+
+Include analytics for tracking sales and user visits.
+
+The result should be a complete clothing eCommerce store, mobile-friendly, SEO-ready, with admin and customer functionality.”
